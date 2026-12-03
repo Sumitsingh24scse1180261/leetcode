@@ -7,6 +7,7 @@
 | [0001-two-sum](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0001-two-sum) |
 | [0036-valid-sudoku](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0036-valid-sudoku) |
 | [0040-combination-sum-ii](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0040-combination-sum-ii) |
+| [0041-first-missing-positive](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0041-first-missing-positive) |
 | [0066-plus-one](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0130-surrounded-regions](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0130-surrounded-regions) |
@@ -52,6 +53,7 @@
 | [0001-two-sum](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0036-valid-sudoku) |
+| [0041-first-missing-positive](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0041-first-missing-positive) |
 | [0904-fruit-into-baskets](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0930-binary-subarrays-with-sum](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0930-binary-subarrays-with-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/0992-subarrays-with-k-different-integers) |
