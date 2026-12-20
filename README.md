@@ -41,6 +41,7 @@
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1563-stone-game-v](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/1563-stone-game-v) |
 | [1626-best-team-with-no-conflicts](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/1626-best-team-with-no-conflicts) |
+| [2104-sum-of-subarray-ranges](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2302-count-subarrays-with-score-less-than-k](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/2302-count-subarrays-with-score-less-than-k) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -313,4 +314,12 @@
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/Sumitsingh24scse1180261/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
